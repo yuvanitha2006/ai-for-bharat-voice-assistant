@@ -1,2 +1,2 @@
 # ai-for-bharat-voice-assistant
-Multilingual Voice-Based AI Assistant for Government Scheme Form Filling
+Multilingual voice-based AI assistant that helps Indian citizens fill government scheme application forms using regional languages.
